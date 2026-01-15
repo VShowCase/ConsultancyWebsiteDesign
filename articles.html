@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS | Real Estate Insights & Articles</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/article.css">
+</head>
+<body>
+    <!-- Modern Navigation -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-building"></i> NEXUS
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#properties">Properties</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link border-bottom" href="articles.html">Insights</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#contact">Contact</a>
+                    </li>
+                    <li class="nav-item ms-2">
+                        <a class="btn btn-primary-modern btn-modern" href="index.html#contact">Get Started</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Article Hero Section -->
+    <section class="article-hero">
+        <div class="container">
+            <div class="article-hero-content fade-in">
+                <h1 class="article-hero-title">Real Estate Insights & Market Intelligence</h1>
+                <p class="article-hero-subtitle">Expert analysis, market trends, investment strategies, and industry insights from our team of specialists.</p>
+                <div class="d-flex justify-content-center gap-3 mt-4">
+                    <a href="#featured" class="btn btn-primary-modern btn-modern">
+                        <i class="bi bi-star me-2"></i> Featured Articles
+                    </a>
+                    <a href="#all-articles" class="btn btn-modern" style="background: white; color: var(--primary);">
+                        <i class="bi bi-grid me-2"></i> All Articles
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Article Categories -->
+    <section class="article-categories">
+        <div class="container">
+            <div class="category-filter">
+                <button class="category-btn active" data-category="all">All Topics</button>
+                <button class="category-btn" data-category="market">Market Trends</button>
+                <button class="category-btn" data-category="investment">Investment</button>
+                <button class="category-btn" data-category="technology">Technology</button>
+                <button class="category-btn" data-category="design">Design & Architecture</button>
+                <button class="category-btn" data-category="legal">Legal & Finance</button>
+                <button class="category-btn" data-category="sustainability">Sustainability</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="py-5" style="background: var(--gray-50);">
+        <div class="container">
+            <div class="row">
+                <!-- Main Articles Column -->
+                <div class="col-lg-8">
+                    <!-- Featured Article -->
+                    <div id="featured" class="featured-article fade-in">
+                        <div class="row g-0">
+                            <div class="col-md-6">
+                                <div class="article-image-container h-100">
+                                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2073&q=80" 
+                                         class="article-image" alt="2024 Market Outlook">
+                                    <div class="article-category-badge">Market Trends</div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="featured-article-content">
+                                    <span class="featured-article-badge">Featured</span>
+                                    <h2 class="mb-3">2024 Real Estate Market Outlook: Navigating the New Normal</h2>
+                                    <p class="text-muted mb-4">Comprehensive analysis of emerging trends, price forecasts, and investment opportunities in the post-pandemic real estate landscape.</p>
+                                    
+                                    <div class="article-meta mb-4">
+                                        <div class="article-date">
+                                            <i class="bi bi-calendar"></i>
+                                            <span>March 15, 2024</span>
+                                        </div>
+                                        <div class="article-read-time">12 min read</div>
+                                    </div>
+                                    
+                                    <p class="mb-4">Discover how shifting demographics, remote work trends, and economic factors are reshaping property markets globally. Our experts analyze data from 50+ markets to provide actionable insights.</p>
+                                    
+                                    <div class="article-author">
+                                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80" 
+                                             class="author-avatar" alt="Author">
+                                        <div>
+                                            <h6 class="mb-1">Michael Chen</h6>
+                                            <p class="text-muted mb-0">Chief Market Analyst</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <button class="btn btn-primary-modern btn-modern mt-4" onclick="openArticleModal('market-outlook')">
+                                        Read Full Article
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Articles Grid -->
+                    <div id="all-articles" class="article-grid">
+                        <!-- Article 1 -->
+                        <div class="article-card-modern fade-in" data-category="investment">
+                            <div class="article-image-container">
+                                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                                     class="article-image" alt="AI in Real Estate">
+                                <div class="article-category-badge">Technology</div>
+                            </div>
+                            <div class="article-content">
+                                <div class="article-meta">
+                                    <div class="article-date">
+                                        <i class="bi bi-calendar"></i>
+                                        <span>March 10, 2024</span>
+                                    </div>
+                                    <div class="article-read-time">8 min read</div>
+                                </div>
+                                <h3 class="article-title">How AI is Revolutionizing Property Valuation and Investment</h3>
+                                <p class="article-excerpt">Explore how machine learning algorithms are transforming property valuation accuracy and identifying investment opportunities with unprecedented precision.</p>
+                                
+                                <div class="article-author">
+                                    <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80" 
+                                         class="author-avatar" alt="Author">
+                                    <div>
+                                        <h6 class="mb-1">Sarah Johnson</h6>
+                                        <p class="text-muted mb-0">Tech Innovation Lead</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Article 2 -->
+                        <div class="article-card-modern fade-in" data-category="sustainability">
+                            <div class="article-image-container">
+                                <img src="https://images.unsplash.com/photo-1513584684374-8bab748fbf90?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2068&q=80" 
+                                     class="article-image" alt="Green Buildings">
+                                <div class="article-category-badge">Sustainability</div>
+                            </div>
+                            <div class="article-content">
+                                <div class="article-meta">
+                                    <div class="article-date">
+                                        <i class="bi bi-calendar"></i>
+                                        <span>March 5, 2024</span>
+                                    </div>
+                                    <div class="article-read-time">10 min read</div>
+                                </div>
+                                <h3 class="article-title">The Rise of Green Buildings: ROI and Environmental Impact</h3>
+                                <p class="article-excerpt">Analyzing the financial returns and environmental benefits of sustainable building practices in commercial and residential real estate development.</p>
+                                
+                                <div class="article-author">
+                                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=928&q=80" 
+                                         class="author-avatar" alt="Author">
+                                    <div>
+                                        <h6 class="mb-1">Emma Rodriguez</h6>
+                                        <p class="text-muted mb-0">Sustainability Director</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Article 3 -->
+                        <div class="article-card-modern fade-in" data-category="design">
+                            <div class="article-image-container">
+                                <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                                     class="article-image" alt="Minimalist Design">
+                                <div class="article-category-badge">Design & Architecture</div>
+                            </div>
+                            <div class="article-content">
+                                <div class="article-meta">
+                                    <div class="article-date">
+                                        <i class="bi bi-calendar"></i>
+                                        <span>February 28, 2024</span>
+                                    </div>
+                                    <div class="article-read-time">6 min read</div>
+                                </div>
+                                <h3 class="article-title">Minimalist Design Trends: Maximizing Space and Value</h3>
+                                <p class="article-excerpt">How minimalist architectural principles are enhancing property values and creating more functional, beautiful living spaces in urban environments.</p>
+                                
+                                <div class="article-author">
+                                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80" 
+                                         class="author-avatar" alt="Author">
+                                    <div>
+                                        <h6 class="mb-1">David Wilson</h6>
+                                        <p class="text-muted mb-0">Architectural Designer</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Article 4 -->
+                        <div class="article-card-modern fade-in" data-category="legal">
+                            <div class="article-image-container">
+                                <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1911&q=80" 
+                                     class="article-image" alt="Legal Regulations">
+                                <div class="article-category-badge">Legal & Finance</div>
+                            </div>
+                            <div class="article-content">
+                                <div class="article-meta">
+                                    <div class="article-date">
+                                        <i class="bi bi-calendar"></i>
+                                        <span>February 20, 2024</span>
+                                    </div>
+                                    <div class="article-read-time">15 min read</div>
+                                </div>
+                                <h3 class="article-title">2024 Real Estate Regulations: What Investors Need to Know</h3>
+                                <p class="article-excerpt">Comprehensive guide to new regulations, tax implications, and compliance requirements affecting real estate investments in major markets.</p>
+                                
+                                <div class="article-author">
+                                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=776&q=80" 
+                                         class="author-avatar" alt="Author">
+                                    <div>
+                                        <h6 class="mb-1">Jennifer Lee</h6>
+                                        <p class="text-muted mb-0">Legal Counsel</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Article 5 -->
+                        <div class="article-card-modern fade-in" data-category="market">
+                            <div class="article-image-container">
+                                <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2073&q=80" 
+                                     class="article-image" alt="Luxury Market">
+                                <div class="article-category-badge">Market Trends</div>
+                            </div>
+                            <div class="article-content">
+                                <div class="article-meta">
+                                    <div class="article-date">
+                                        <i class="bi bi-calendar"></i>
+                                        <span>February 15, 2024</span>
+                                    </div>
+                                    <div class="article-read-time">9 min read</div>
+                                </div>
+                                <h3 class="article-title">Luxury Real Estate Trends: What High-Net-Worth Buyers Want</h3>
+                                <p class="article-excerpt">Insights into evolving preferences of luxury property buyers, from smart home technology to wellness amenities and sustainable features.</p>
+                                
+                                <div class="article-author">
+                                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80" 
+                                         class="author-avatar" alt="Author">
+                                    <div>
+                                        <h6 class="mb-1">Robert Kim</h6>
+                                        <p class="text-muted mb-0">Luxury Market Specialist</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Article 6 -->
+                        <div class="article-card-modern fade-in" data-category="investment">
+                            <div class="article-image-container">
+                                <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                                     class="article-image" alt="Commercial Real Estate">
+                                <div class="article-category-badge">Investment</div>
+                            </div>
+                            <div class="article-content">
+                                <div class="article-meta">
+                                    <div class="article-date">
+                                        <i class="bi bi-calendar"></i>
+                                        <span>February 10, 2024</span>
+                                    </div>
+                                    <div class="article-read-time">11 min read</div>
+                                </div>
+                                <h3 class="article-title">Commercial Real Estate Outlook: Opportunities in Changing Markets</h3>
+                                <p class="article-excerpt">Analysis of commercial property sectors showing resilience and growth potential amid evolving work patterns and consumer behaviors.</p>
+                                
+                                <div class="article-author">
+                                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                                         class="author-avatar" alt="Author">
+                                    <div>
+                                        <h6 class="mb-1">Thomas Wright</h6>
+                                        <p class="text-muted mb-0">Investment Strategist</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination-modern">
+                        <a href="#" class="page-link-modern">
+                            <i class="bi bi-chevron-left"></i>
+                        </a>
+                        <a href="#" class="page-link-modern active">1</a>
+                        <a href="#" class="page-link-modern">2</a>
+                        <a href="#" class="page-link-modern">3</a>
+                        <a href="#" class="page-link-modern">4</a>
+                        <a href="#" class="page-link-modern">5</a>
+                        <a href="#" class="page-link-modern">
+                            <i class="bi bi-chevron-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="col-lg-4">
+                    <div class="article-sidebar">
+                        <!-- About Widget -->
+                        <div class="sidebar-widget fade-in" style="animation-delay: 0.1s">
+                            <h3 class="widget-title">
+                                <i class="bi bi-info-circle"></i>
+                                About Our Insights
+                            </h3>
+                            <p class="mb-0">Our team of experts provides data-driven analysis, market intelligence, and actionable insights to help you make informed real estate decisions.</p>
+                        </div>
+
+                        <!-- Recent Articles Widget -->
+                        <div class="sidebar-widget fade-in" style="animation-delay: 0.2s">
+                            <h3 class="widget-title">
+                                <i class="bi bi-clock-history"></i>
+                                Recent Articles
+                            </h3>
+                            <ul class="recent-articles-list">
+                                <li class="recent-article-item">
+                                    <h4 class="recent-article-title">Urban Redevelopment Opportunities in 2024</h4>
+                                    <div class="recent-article-date">March 12, 2024</div>
+                                </li>
+                                <li class="recent-article-item">
+                                    <h4 class="recent-article-title">Smart Home Integration: Costs vs. Value</h4>
+                                    <div class="recent-article-date">March 8, 2024</div>
+                                </li>
+                                <li class="recent-article-item">
+                                    <h4 class="recent-article-title">International Investment Hotspots Analysis</h4>
+                                    <div class="recent-article-date">March 3, 2024</div>
+                                </li>
+                                <li class="recent-article-item">
+                                    <h4 class="recent-article-title">The Future of Co-Living Spaces</h4>
+                                    <div class="recent-article-date">February 25, 2024</div>
+                                </li>
+                                <li class="recent-article-item">
+                                    <h4 class="recent-article-title">Real Estate Crowdfunding: Risks & Rewards</h4>
+                                    <div class="recent-article-date">February 18, 2024</div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Categories Widget -->
+                        <div class="sidebar-widget fade-in" style="animation-delay: 0.3s">
+                            <h3 class="widget-title">
+                                <i class="bi bi-tags"></i>
+                                Article Categories
+                            </h3>
+                            <div class="tag-cloud">
+                                <span class="tag">Market Trends</span>
+                                <span class="tag">Investment</span>
+                                <span class="tag">Technology</span>
+                                <span class="tag">Design</span>
+                                <span class="tag">Legal</span>
+                                <span class="tag">Sustainability</span>
+                                <span class="tag">Luxury</span>
+                                <span class="tag">Commercial</span>
+                                <span class="tag">Residential</span>
+                                <span class="tag">Finance</span>
+                            </div>
+                        </div>
+
+                        <!-- Newsletter Widget -->
+                        <div class="sidebar-widget newsletter-widget fade-in" style="animation-delay: 0.4s">
+                            <h3 class="widget-title">
+                                <i class="bi bi-envelope"></i>
+                                Stay Informed
+                            </h3>
+                            <p class="mb-3 opacity-75">Get the latest insights and market analysis delivered to your inbox.</p>
+                            <div class="input-group mb-3">
+                                <input type="email" class="form-control" placeholder="Your email address" id="newsletter-email">
+                                <button class="btn btn-modern" style="background: white; color: var(--primary);" onclick="subscribeNewsletter()">
+                                    <i class="bi bi-arrow-right"></i>
+                                </button>
+                            </div>
+                            <p class="small opacity-75 mb-0">No spam. Unsubscribe anytime.</p>
+                        </div>
+
+                        <!-- Popular Authors -->
+                        <div class="sidebar-widget fade-in" style="animation-delay: 0.5s">
+                            <h3 class="widget-title">
+                                <i class="bi bi-people"></i>
+                                Featured Authors
+                            </h3>
+                            <div class="row g-3">
+                                <div class="col-6">
+                                    <div class="text-center">
+                                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80" 
+                                             class="author-avatar mb-2" alt="Author">
+                                        <h6 class="mb-1">Michael Chen</h6>
+                                        <p class="text-muted small">Market Analyst</p>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="text-center">
+                                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80" 
+                                             class="author-avatar mb-2" alt="Author">
+                                        <h6 class="mb-1">Sarah Johnson</h6>
+                                        <p class="text-muted small">Tech Expert</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-5" style="background: var(--gradient-primary);">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h2 class="text-white mb-3">Ready to Apply These Insights?</h2>
+                    <p class="text-white opacity-75 mb-0">Connect with our experts to discuss how these trends can inform your real estate strategy.</p>
+                </div>
+                <div class="col-lg-4 text-lg-end">
+                    <button class="btn btn-primary-modern btn-modern" onclick="openContactModal()">
+                        <i class="bi bi-calendar-check me-2"></i> Schedule Consultation
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-modern">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h4 class="mb-4">
+                        <i class="bi bi-building me-2"></i> NEXUS
+                    </h4>
+                    <p class="opacity-75 mb-4">Redefining real estate with technology, transparency, and exceptional service for the modern era.</p>
+                    <div class="social-icons-modern d-flex justify-content-start gap-2 mt-4">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-4">
+                    <div class="footer-links-modern">
+                        <h5 class="mb-3">Company</h5>
+                        <a href="#about">About Us</a>
+                        <a href="#services">Services</a>
+                        <a href="#properties">Properties</a>
+                        <a href="#">Careers</a>
+                        <a href="#">Press</a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-4">
+                    <div class="footer-links-modern">
+                        <h5 class="mb-3">Resources</h5>
+                        <a href="#">Market Reports</a>
+                        <a href="#">Investment Guide</a>
+                        <a href="#">Blog</a>
+                        <a href="#">FAQ</a>
+                        <a href="#">Support</a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-4">
+                    <div class="footer-links-modern">
+                        <h5 class="mb-3">Legal</h5>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Cookie Policy</a>
+                        <a href="#">Accessibility</a>
+                        <a href="#">Compliance</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5 pt-4 border-top border-secondary">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0 opacity-75">&copy; 2024 Nexus Real Estate. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="mb-0 opacity-75">Designed with <i class="bi bi-heart-fill text-danger"></i> for modern living</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Contact Modal -->
+    <div id="contactModal" class="contact-modal">
+        <div class="modal-content-modern">
+            <button class="modal-close" onclick="closeContactModal()">&times;</button>
+            <h3 class="mb-4 gradient-text">Schedule a Consultation</h3>
+            <p class="text-muted mb-4">Fill out the form below and our team will contact you within 24 hours.</p>
+            
+            <form class="contact-form-modern" onsubmit="submitContactForm(event)">
+                <input type="text" class="form-control" placeholder="First Name" required>
+                <input type="text" class="form-control" placeholder="Last Name" required>
+                <input type="email" class="form-control" placeholder="Email Address" required>
+                <input type="tel" class="form-control" placeholder="Phone Number">
+                
+                <select class="form-control" required>
+                    <option value="">Service Interested In</option>
+                    <option>Buying a Property</option>
+                    <option>Selling a Property</option>
+                    <option>Real Estate Investment</option>
+                    <option>Property Management</option>
+                    <option>Market Consultation</option>
+                </select>
+                
+                <textarea class="form-control" rows="4" placeholder="Tell us about your requirements..." required></textarea>
+                
+                <button type="submit" class="btn btn-primary-modern btn-modern w-100 mt-3">
+                    <i class="bi bi-send me-2"></i> Submit Request
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Article Detail Modal -->
+    <div id="articleModal" class="contact-modal">
+        <div class="modal-content-modern" style="max-width: 800px; max-height: 90vh; overflow-y: auto;">
+            <button class="modal-close" onclick="closeArticleModal()">&times;</button>
+            <div id="articleModalContent">
+                <!-- Content will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Modern JavaScript -->
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+        
+        // Category filtering
+        document.querySelectorAll('.category-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                // Update active button
+                document.querySelectorAll('.category-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                
+                const category = this.getAttribute('data-category');
+                const articles = document.querySelectorAll('.article-card-modern');
+                
+                if (category === 'all') {
+                    articles.forEach(article => {
+                        article.style.display = 'block';
+                        setTimeout(() => {
+                            article.style.opacity = '1';
+                            article.style.transform = 'translateY(0)';
+                        }, 10);
+                    });
+                } else {
+                    articles.forEach(article => {
+                        if (article.getAttribute('data-category') === category) {
+                            article.style.display = 'block';
+                            setTimeout(() => {
+                                article.style.opacity = '1';
+                                article.style.transform = 'translateY(0)';
+                            }, 10);
+                        } else {
+                            article.style.opacity = '0';
+                            article.style.transform = 'translateY(20px)';
+                            setTimeout(() => {
+                                article.style.display = 'none';
+                            }, 300);
+                        }
+                    });
+                }
+            });
+        });
+        
+        // Scroll animations
+        function checkScroll() {
+            const elements = document.querySelectorAll('.fade-in');
+            
+            elements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.classList.add('visible');
+                }
+            });
+        }
+        
+        // Article card hover effects
+        document.querySelectorAll('.article-card-modern').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-8px)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+            });
+        });
+        
+        // Newsletter subscription
+        function subscribeNewsletter() {
+            const emailInput = document.getElementById('newsletter-email');
+            if (emailInput.value) {
+                alert('Thank you for subscribing to our newsletter!');
+                emailInput.value = '';
+            } else {
+                alert('Please enter your email address.');
+            }
+        }
+        
+        // Tag cloud interaction
+        document.querySelectorAll('.tag').forEach(tag => {
+            tag.addEventListener('click', function() {
+                const tagText = this.textContent;
+                const categoryBtn = Array.from(document.querySelectorAll('.category-btn'))
+                    .find(btn => btn.textContent === tagText);
+                
+                if (categoryBtn) {
+                    categoryBtn.click();
+                }
+            });
+        });
+        
+        // Smooth scrolling for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    e.preventDefault();
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Contact Modal Functions
+        function openContactModal() {
+            document.getElementById('contactModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closeContactModal() {
+            document.getElementById('contactModal').classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+        
+        function submitContactForm(event) {
+            event.preventDefault();
+            alert('Thank you for your consultation request! We will contact you within 24 hours.');
+            closeContactModal();
+            event.target.reset();
+        }
+        
+        // Article Modal Functions
+        function openArticleModal(articleId) {
+            const modalContent = document.getElementById('articleModalContent');
+            
+            // Sample article content
+            const articleContent = `
+                <div class="article-detail">
+                    <span class="featured-article-badge d-inline-block mb-3">Market Trends</span>
+                    <h2 class="mb-4">2024 Real Estate Market Outlook: Navigating the New Normal</h2>
+                    
+                    <div class="article-meta mb-4">
+                        <div class="article-date">
+                            <i class="bi bi-calendar"></i>
+                            <span>March 15, 2024</span>
+                        </div>
+                        <div class="article-read-time">12 min read</div>
+                    </div>
+                    
+                    <div class="article-author mb-5">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80" 
+                             class="author-avatar" alt="Author">
+                        <div>
+                            <h6 class="mb-1">Michael Chen</h6>
+                            <p class="text-muted mb-0">Chief Market Analyst | 15+ years experience</p>
+                        </div>
+                    </div>
+                    
+                    <div class="article-image-container mb-4">
+                        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2073&q=80" 
+                             class="article-image" alt="2024 Market Outlook" style="border-radius: var(--radius-md);">
+                    </div>
+                    
+                    <div class="article-body">
+                        <h4 class="mb-3">Executive Summary</h4>
+                        <p class="mb-4">The real estate market is undergoing a significant transformation as we move through 2024. After the turbulence of recent years, we're seeing the emergence of new patterns, opportunities, and challenges that are reshaping the industry landscape.</p>
+                        
+                        <h4 class="mb-3">Key Trends to Watch</h4>
+                        <ul class="mb-4">
+                            <li class="mb-2"><strong>Remote Work Impact:</strong> The continued prevalence of remote work is driving demand for home offices and properties in secondary markets.</li>
+                            <li class="mb-2"><strong>Sustainability Focus:</strong> Energy-efficient homes and green buildings are commanding premium prices.</li>
+                            <li class="mb-2"><strong>Technology Integration:</strong> Smart home features are becoming standard expectations for buyers.</li>
+                            <li class="mb-2"><strong>Urban Resurgence:</strong> Cities are rebounding as cultural and economic centers.</li>
+                        </ul>
+                        
+                        <h4 class="mb-3">Regional Market Analysis</h4>
+                        <p class="mb-4">Our analysis of 50+ global markets reveals distinct regional variations. While some areas continue to see price appreciation, others are experiencing market corrections. Understanding these regional differences is crucial for informed investment decisions.</p>
+                        
+                        <h4 class="mb-3">Investment Opportunities</h4>
+                        <p class="mb-4">Despite economic uncertainties, several sectors show strong potential for growth. These include multifamily housing in growing metropolitan areas, logistics properties supporting e-commerce, and sustainable development projects.</p>
+                        
+                        <h4 class="mb-3">Conclusion</h4>
+                        <p class="mb-4">The 2024 real estate market presents both challenges and opportunities. Success will depend on strategic positioning, thorough market research, and adaptability to changing conditions. Those who stay informed and agile will be best positioned to capitalize on emerging trends.</p>
+                        
+                        <div class="alert alert-light border" role="alert">
+                            <h5 class="alert-heading"><i class="bi bi-lightbulb me-2"></i> Key Takeaway</h5>
+                            <p class="mb-0">The most successful real estate strategies in 2024 will balance traditional fundamentals with adaptability to new market realities.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-5 pt-4 border-top">
+                        <h5 class="mb-3">Share This Article</h5>
+                        <div class="d-flex gap-2">
+                            <button class="btn btn-secondary-modern btn-modern">
+                                <i class="bi bi-facebook me-2"></i> Share
+                            </button>
+                            <button class="btn btn-secondary-modern btn-modern">
+                                <i class="bi bi-twitter me-2"></i> Tweet
+                            </button>
+                            <button class="btn btn-secondary-modern btn-modern">
+                                <i class="bi bi-linkedin me-2"></i> Share
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+            
+            modalContent.innerHTML = articleContent;
+            document.getElementById('articleModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closeArticleModal() {
+            document.getElementById('articleModal').classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+        
+        // Scroll to top function
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+        
+        // Initialize on load
+        window.addEventListener('load', function() {
+            checkScroll();
+            
+            // Add scroll event listener
+            window.addEventListener('scroll', checkScroll);
+            
+            // Add hover effect to tags
+            document.querySelectorAll('.tag').forEach(tag => {
+                tag.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-2px)';
+                });
+                
+                tag.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                });
+            });
+            
+            // Close modal when clicking outside
+            document.querySelectorAll('.contact-modal').forEach(modal => {
+                modal.addEventListener('click', function(e) {
+                    if (e.target === this) {
+                        if (this.id === 'contactModal') {
+                            closeContactModal();
+                        } else if (this.id === 'articleModal') {
+                            closeArticleModal();
+                        }
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

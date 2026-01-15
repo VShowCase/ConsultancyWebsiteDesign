@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS | Modern Real Estate Solutions</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <!-- Modern Navigation -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="bi bi-building"></i> NEXUS
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#properties">Properties</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link border-bottom" href="articles.html">Insights</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item ms-2">
+                        <a class="btn btn-primary-modern btn-modern" href="#contact">Get Started</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Modern Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="hero-content fade-in">
+                        <h1 class="hero-title mb-4">
+                            Redefining <span class="gradient-text">Modern</span><br>Real Estate Experiences
+                        </h1>
+                        <p class="hero-subtitle">
+                            Discover premium properties with cutting-edge technology, expert guidance, and seamless transactions. Your journey to the perfect property starts here.
+                        </p>
+                        <div class="d-flex flex-wrap gap-3 mt-4">
+                            <a href="#properties" class="btn btn-primary-modern btn-modern">Explore Properties</a>
+                            <a href="#contact" class="btn btn-secondary-modern btn-modern">
+                                <i class="bi bi-play-circle me-2"></i> Virtual Tour
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="position-relative floating">
+                        <div class="card-image-container rounded-3 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2071&q=80" 
+                                 class="card-image" alt="Modern Property">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Filter -->
+    <div class="container">
+        <div class="search-filter-modern fade-in">
+            <h4 class="mb-4">Find Your Perfect Property</h4>
+            <div class="row g-3">
+                <div class="col-lg-3 col-md-6">
+                    <select class="form-select">
+                        <option selected>Property Type</option>
+                        <option value="apartment">Apartment</option>
+                        <option value="villa">Villa</option>
+                        <option value="penthouse">Penthouse</option>
+                        <option value="townhouse">Townhouse</option>
+                    </select>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <select class="form-select">
+                        <option selected>Location</option>
+                        <option value="downtown">Downtown</option>
+                        <option value="suburb">Suburb</option>
+                        <option value="waterfront">Waterfront</option>
+                        <option value="hills">Hills</option>
+                    </select>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <select class="form-select">
+                        <option selected>Price Range</option>
+                        <option value="500k">$500K - $1M</option>
+                        <option value="1m">$1M - $2M</option>
+                        <option value="2m">$2M - $5M</option>
+                        <option value="5m">$5M+</option>
+                    </select>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <button class="btn btn-primary-modern btn-modern w-100">
+                        <i class="bi bi-search me-2"></i> Search Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3 col-6 fade-in">
+                    <div class="stat-card">
+                        <div class="stat-number" data-count="1500">0</div>
+                        <p class="text-muted mb-0">Properties Sold</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 fade-in" style="animation-delay: 0.1s">
+                    <div class="stat-card">
+                        <div class="stat-number" data-count="98">0</div>
+                        <p class="text-muted mb-0">Satisfaction Rate</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 fade-in" style="animation-delay: 0.2s">
+                    <div class="stat-card">
+                        <div class="stat-number" data-count="25">0</div>
+                        <p class="text-muted mb-0">Years Experience</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 fade-in" style="animation-delay: 0.3s">
+                    <div class="stat-card">
+                        <div class="stat-number" data-count="12">0</div>
+                        <p class="text-muted mb-0">Global Awards</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Properties Section -->
+    <section id="properties" class="section-modern">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="section-title text-center">Featured Properties</h2>
+                    <p class="text-muted">Curated selection of premium modern properties</p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Property 1 -->
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="modern-card">
+                        <div class="card-image-container">
+                            <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                                 class="card-image" alt="Skyline Penthouse">
+                            <div class="card-badge">For Sale</div>
+                        </div>
+                        <div class="p-4">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <h5 class="mb-1">Skyline Penthouse</h5>
+                                    <p class="text-muted mb-0">
+                                        <i class="bi bi-geo-alt me-1"></i> Downtown, Manhattan
+                                    </p>
+                                </div>
+                                <h4 class="gradient-text mb-0">$3.2M</h4>
+                            </div>
+                            
+                            <p class="mb-3">Panoramic city views from this luxurious 3-bedroom penthouse with smart home automation and private rooftop terrace.</p>
+                            
+                            <div class="property-features">
+                                <div class="feature-item">
+                                    <i class="bi bi-house-door"></i>
+                                    <span>2,800 sqft</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="bi bi-door-closed"></i>
+                                    <span>3 beds</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="bi bi-droplet"></i>
+                                    <span>3 baths</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="bi bi-car-front"></i>
+                                    <span>2 parking</span>
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex gap-2 mt-4">
+                                <a href="#" class="btn btn-primary-modern btn-modern flex-grow-1">
+                                    <i class="bi bi-eye me-2"></i> View Details
+                                </a>
+                                <a href="#" class="btn btn-secondary-modern btn-modern">
+                                    <i class="bi bi-heart"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 2 -->
+                <div class="col-lg-4 col-md-6 fade-in" style="animation-delay: 0.1s">
+                    <div class="modern-card">
+                        <div class="card-image-container">
+                            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                                 class="card-image" alt="Modern Villa">
+                            <div class="card-badge">For Rent</div>
+                        </div>
+                        <div class="p-4">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <h5 class="mb-1">Minimalist Villa</h5>
+                                    <p class="text-muted mb-0">
+                                        <i class="bi bi-geo-alt me-1"></i> Malibu, California
+                                    </p>
+                                </div>
+                                <h4 class="gradient-text mb-0">$12K/mo</h4>
+                            </div>
+                            
+                            <p class="mb-3">Architectural masterpiece featuring clean lines, floor-to-ceiling windows, and seamless indoor-outdoor living spaces.</p>
+                            
+                            <div class="property-features">
+                                <div class="feature-item">
+                                    <i class="bi bi-house-door"></i>
+                                    <span>4,200 sqft</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="bi bi-door-closed"></i>
+                                    <span>4 beds</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="bi bi-droplet"></i>
+                                    <span>4.5 baths</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="bi bi-tree"></i>
+                                    <span>Pool</span>
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex gap-2 mt-4">
+                                <a href="#" class="btn btn-primary-modern btn-modern flex-grow-1">
+                                    <i class="bi bi-eye me-2"></i> View Details
+                                </a>
+                                <a href="#" class="btn btn-secondary-modern btn-modern">
+                                    <i class="bi bi-heart"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 3 -->
+                <div class="col-lg-4 col-md-6 fade-in" style="animation-delay: 0.2s">
+                    <div class="modern-card">
+                        <div class="card-image-container">
+                            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                                 class="card-image" alt="Urban Loft">
+                            <div class="card-badge">For Sale</div>
+                        </div>
+                        <div class="p-4">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <h5 class="mb-1">Urban Industrial Loft</h5>
+                                    <p class="text-muted mb-0">
+                                        <i class="bi bi-geo-alt me-1"></i> Brooklyn, New York
+                                    </p>
+                                </div>
+                                <h4 class="gradient-text mb-0">$1.8M</h4>
+                            </div>
+                            
+                            <p class="mb-3">Converted warehouse with exposed brick, high ceilings, and modern industrial design in the heart of the arts district.</p>
+                            
+                            <div class="property-features">
+                                <div class="feature-item">
+                                    <i class="bi bi-house-door"></i>
+                                    <span>2,200 sqft</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="bi bi-door-closed"></i>
+                                    <span>2 beds</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="bi bi-droplet"></i>
+                                    <span>2 baths</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="bi bi-building"></i>
+                                    <span>Loft</span>
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex gap-2 mt-4">
+                                <a href="#" class="btn btn-primary-modern btn-modern flex-grow-1">
+                                    <i class="bi bi-eye me-2"></i> View Details
+                                </a>
+                                <a href="#" class="btn btn-secondary-modern btn-modern">
+                                    <i class="bi bi-heart"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5 fade-in" style="animation-delay: 0.3s">
+                <a href="#" class="btn btn-primary-modern btn-modern">
+                    <i class="bi bi-grid me-2"></i> View All Properties
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-modern section-modern-light">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="section-title text-center">Our Services</h2>
+                    <p class="text-muted">Comprehensive real estate solutions for modern living</p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="bi bi-search"></i>
+                        </div>
+                        <h4 class="mb-3">Smart Property Search</h4>
+                        <p class="text-muted">AI-powered property matching with virtual tours and personalized recommendations based on your preferences.</p>
+                        <a href="#" class="btn btn-secondary-modern btn-modern mt-3">Learn More</a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 fade-in" style="animation-delay: 0.1s">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="bi bi-graph-up"></i>
+                        </div>
+                        <h4 class="mb-3">Investment Analytics</h4>
+                        <p class="text-muted">Data-driven investment strategies with market analysis, ROI projections, and portfolio optimization tools.</p>
+                        <a href="#" class="btn btn-secondary-modern btn-modern mt-3">Learn More</a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 fade-in" style="animation-delay: 0.2s">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="bi bi-house-check"></i>
+                        </div>
+                        <h4 class="mb-3">Digital Management</h4>
+                        <p class="text-muted">Complete property management services with digital platforms for maintenance, payments, and tenant communication.</p>
+                        <a href="#" class="btn btn-secondary-modern btn-modern mt-3">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-modern">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 fade-in">
+                    <h2 class="section-title">About Nexus Real Estate</h2>
+                    <p class="mb-4">We're revolutionizing the real estate industry by combining cutting-edge technology with personalized service. Our mission is to create seamless property experiences for the modern world.</p>
+                    
+                    <div class="mb-4">
+                        <h5 class="mb-3"><i class="bi bi-check-circle-fill text-success me-2"></i> Our Vision</h5>
+                        <p>To become the world's most trusted digital real estate platform, transforming how people discover, buy, and manage properties.</p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5 class="mb-3"><i class="bi bi-check-circle-fill text-success me-2"></i> Our Approach</h5>
+                        <p>Leveraging AI, VR technology, and data analytics to provide transparent, efficient, and personalized real estate solutions.</p>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-primary-modern btn-modern">Connect With Us</a>
+                </div>
+                
+                <div class="col-lg-6 fade-in" style="animation-delay: 0.2s">
+                    <div class="row g-3">
+                        <div class="col-6">
+                            <div class="stat-card h-100">
+                                <div class="stat-number" data-count="2010">0</div>
+                                <p class="text-muted mb-0">Year Founded</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="stat-card h-100">
+                                <div class="stat-number" data-count="50">0</div>
+                                <p class="text-muted mb-0">Cities Worldwide</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="stat-card h-100">
+                                <div class="stat-number" data-count="200">0</div>
+                                <p class="text-muted mb-0">Expert Agents</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="stat-card h-100">
+                                <div class="stat-number" data-count="99">0</div>
+                                <p class="text-muted mb-0">Digital Transactions</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section-modern section-modern-light">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="section-title text-center">Client Experiences</h2>
+                    <p class="text-muted">What our clients say about their Nexus experience</p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4 fade-in">
+                    <div class="testimonial-card-modern">
+                        <p class="mb-4">"The digital process was seamless. From virtual tours to digital signing, everything was handled efficiently. Found my dream apartment in 2 weeks!"</p>
+                        <div class="client-info-modern">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80" 
+                                 class="client-avatar" alt="Client">
+                            <div>
+                                <h6 class="mb-1">Sarah Johnson</h6>
+                                <p class="text-muted mb-0">Tech Entrepreneur</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 fade-in" style="animation-delay: 0.1s">
+                    <div class="testimonial-card-modern">
+                        <p class="mb-4">"The investment analytics provided insights I couldn't find elsewhere. My portfolio has grown 35% since working with Nexus."</p>
+                        <div class="client-info-modern">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80" 
+                                 class="client-avatar" alt="Client">
+                            <div>
+                                <h6 class="mb-1">Michael Chen</h6>
+                                <p class="text-muted mb-0">Investment Banker</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 fade-in" style="animation-delay: 0.2s">
+                    <div class="testimonial-card-modern">
+                        <p class="mb-4">"As an international buyer, the digital platform made the entire process transparent and stress-free. Highly recommend!"</p>
+                        <div class="client-info-modern">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=928&q=80" 
+                                 class="client-avatar" alt="Client">
+                            <div>
+                                <h6 class="mb-1">Emma Rodriguez</h6>
+                                <p class="text-muted mb-0">Global Executive</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section-modern">
+        <div class="container">
+            <div class="newsletter-modern text-center fade-in">
+                <h2 class="mb-4">Stay Ahead in Real Estate</h2>
+                <p class="mb-4 opacity-75">Subscribe to our newsletter for market insights, property alerts, and exclusive content.</p>
+                
+                <div class="row justify-content-center">
+                    <div class="col-lg-6">
+                        <div class="input-group mb-3">
+                            <input type="email" class="form-control" placeholder="Enter your email">
+                            <button class="btn btn-primary-modern btn-modern" type="button">
+                                Subscribe
+                            </button>
+                        </div>
+                        <p class="small opacity-75">By subscribing, you agree to our Privacy Policy</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-modern">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="section-title text-center">Get In Touch</h2>
+                    <p class="text-muted">Ready to start your real estate journey? Contact us today.</p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-8 mb-4 fade-in">
+                    <div class="calculator-modern">
+                        <h4 class="mb-4">Schedule a Consultation</h4>
+                        <form class="contact-form-modern">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control" placeholder="First Name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control" placeholder="Last Name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="email" class="form-control" placeholder="Email Address" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="tel" class="form-control" placeholder="Phone Number">
+                                </div>
+                                <div class="col-12">
+                                    <select class="form-select">
+                                        <option selected>I'm interested in...</option>
+                                        <option>Buying a Property</option>
+                                        <option>Selling a Property</option>
+                                        <option>Property Investment</option>
+                                        <option>Property Management</option>
+                                        <option>Market Consultation</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <textarea class="form-control" rows="4" placeholder="Tell us about your requirements..."></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary-modern btn-modern w-100">
+                                        <i class="bi bi-send me-2"></i> Send Message
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 fade-in" style="animation-delay: 0.2s">
+                    <div class="calculator-modern h-100">
+                        <h4 class="mb-4">Contact Information</h4>
+                        
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-start align-items-center mb-3">
+                                <div class="service-icon me-3" style="width: 50px; height: 50px;">
+                                    <i class="bi bi-geo-alt"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-1">Visit Our Office</h6>
+                                    <p class="text-muted mb-0">123 Modern Ave, Suite 500<br>New York, NY 10001</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-start align-items-center mb-3">
+                                <div class="service-icon me-3" style="width: 50px; height: 50px;">
+                                    <i class="bi bi-telephone"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-1">Call Us</h6>
+                                    <p class="text-muted mb-0">+1 (555) 123-4567<br>Mon-Fri, 9am-6pm EST</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-start align-items-center mb-3">
+                                <div class="service-icon me-3" style="width: 50px; height: 50px;">
+                                    <i class="bi bi-envelope"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-1">Email Us</h6>
+                                    <p class="text-muted mb-0">hello@nexusrealestate.com<br>Response within 24 hours</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="social-icons-modern d-flex justify-content-center gap-2 mt-4">
+                            <a href="#" class="border"><i class="bi bi-facebook"></i></a>
+                            <a href="#" class="border"><i class="bi bi-twitter"></i></a>
+                            <a href="#" class="border"><i class="bi bi-instagram"></i></a>
+                            <a href="#" class="border"><i class="bi bi-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-modern">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h4 class="mb-4">
+                        <i class="bi bi-building me-2"></i> NEXUS
+                    </h4>
+                    <p class="opacity-75 mb-4">Redefining real estate with technology, transparency, and exceptional service for the modern era.</p>
+                    <div class="social-icons-modern d-flex justify-content-start gap-2 mt-4">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-4">
+                    <div class="footer-links-modern">
+                        <h5 class="mb-3">Company</h5>
+                        <a href="#about">About Us</a>
+                        <a href="#services">Services</a>
+                        <a href="#properties">Properties</a>
+                        <a href="#">Careers</a>
+                        <a href="#">Press</a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-4">
+                    <div class="footer-links-modern">
+                        <h5 class="mb-3">Resources</h5>
+                        <a href="#">Market Reports</a>
+                        <a href="#">Investment Guide</a>
+                        <a href="#">Blog</a>
+                        <a href="#">FAQ</a>
+                        <a href="#">Support</a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-4">
+                    <div class="footer-links-modern">
+                        <h5 class="mb-3">Legal</h5>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Cookie Policy</a>
+                        <a href="#">Accessibility</a>
+                        <a href="#">Compliance</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5 pt-4 border-top border-secondary">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0 opacity-75">&copy; 2024 Nexus Real Estate. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="mb-0 opacity-75">Designed with <i class="bi bi-heart-fill text-danger"></i> for modern living</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Modern JavaScript -->
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+        
+        // Counter animation
+        function animateCounters() {
+            const counters = document.querySelectorAll('.stat-number');
+            const speed = 200;
+            
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-count');
+                const count = +counter.innerText;
+                const increment = target / speed;
+                
+                if (count < target) {
+                    counter.innerText = Math.ceil(count + increment);
+                    setTimeout(animateCounters, 1);
+                } else {
+                    counter.innerText = target;
+                }
+            });
+        }
+        
+        // Scroll animations
+        function checkScroll() {
+            const elements = document.querySelectorAll('.fade-in');
+            
+            elements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.classList.add('visible');
+                }
+            });
+        }
+        
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Update active nav link
+                    document.querySelectorAll('.nav-link').forEach(link => {
+                        link.classList.remove('active');
+                    });
+                    this.classList.add('active');
+                }
+            });
+        });
+        
+        // Form submission
+        document.querySelector('.contact-form-modern').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will contact you within 24 hours.');
+            this.reset();
+        });
+        
+        // Newsletter submission
+        document.querySelector('.newsletter-modern button').addEventListener('click', function() {
+            const emailInput = document.querySelector('.newsletter-modern input');
+            if (emailInput.value) {
+                alert('Thank you for subscribing to our newsletter!');
+                emailInput.value = '';
+            }
+        });
+        
+        // Initialize on load
+        window.addEventListener('load', function() {
+            checkScroll();
+            setTimeout(animateCounters, 500);
+            
+            // Add scroll event listener
+            window.addEventListener('scroll', checkScroll);
+            
+            // Add click event to property hearts
+            document.querySelectorAll('.btn-secondary-modern .bi-heart').forEach(heart => {
+                heart.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    this.classList.toggle('bi-heart');
+                    this.classList.toggle('bi-heart-fill');
+                    this.classList.toggle('text-danger');
+                });
+            });
+        });
+        
+        // Property card hover effects
+        document.querySelectorAll('.modern-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-8px)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+            });
+        });
+    </script>
+</body>
+</html>
